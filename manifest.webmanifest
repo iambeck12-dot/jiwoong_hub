@@ -1,0 +1,25 @@
+{
+  "name": "지웅이 야구 허브",
+  "short_name": "지웅이 야구",
+  "description": "백지웅의 야구 기록, 레슨 달력, 중계, 게임을 한곳에서 여는 허브",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
