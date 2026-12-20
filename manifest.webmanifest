@@ -3,6 +3,7 @@
   "short_name": "지웅이 야구",
   "description": "백지웅의 야구 기록, 레슨 달력, 중계, 게임을 한곳에서 여는 허브",
   "lang": "ko",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

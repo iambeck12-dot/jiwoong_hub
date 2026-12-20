@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jiwoong-hub-v2';
+const CACHE_NAME = 'jiwoong-hub-v3';
 const APP_SHELL = [
   './',
   './index.html',
